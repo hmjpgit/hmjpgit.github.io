@@ -6,52 +6,64 @@
 <title>Jayaprakash H M</title>
 <style>
   * { box-sizing: border-box; }
+
+  html {
+    /* Base font size grows on small screens, capped on large */
+    font-size: clamp(17px, 4.2vw, 19px);
+  }
+
   body {
     font-family: Georgia, "Times New Roman", serif;
     max-width: 900px;
     margin: 0 auto;
     padding: 20px 16px 60px 16px;
-    line-height: 1.6;
+    line-height: 1.65;
     color: #222;
     background: #fff;
-    font-size: 16px;
+    font-size: 1rem;
   }
-  h1 { font-size: 1.7em; margin: 0 0 6px 0; }
+
+  h1 { font-size: 1.9rem; margin: 0 0 8px 0; }
   h2 {
-    font-size: 1.2em;
+    font-size: 1.35rem;
     margin: 32px 0 10px 0;
     border-bottom: 1px solid #ccc;
     padding-bottom: 4px;
   }
-  h3 { font-size: 1.05em; margin: 0 0 2px 0; }
-  p { margin: 4px 0 8px 0; }
-  ul { margin: 6px 0 12px 0; padding-left: 22px; }
-  li { margin-bottom: 3px; }
-  .contact { font-size: 0.95em; margin-bottom: 10px; }
+  h3 { font-size: 1.1rem; margin: 0 0 2px 0; }
+  p { margin: 6px 0 10px 0; }
+  ul { margin: 8px 0 14px 0; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+
+  .contact { font-size: 0.95rem; margin-bottom: 10px; }
   .contact span { display: inline-block; margin-right: 14px; }
+
   .entry { margin-bottom: 18px; }
   .date {
     float: right;
     font-weight: bold;
-    font-size: 0.9em;
+    font-size: 0.9rem;
     color: #444;
     margin-left: 10px;
   }
-  hr { border: 0; border-top: 1px solid #ddd; margin: 40px 0 10px 0; }
-  .note { font-size: 0.8em; color: #777; text-align: right; margin: 0; }
 
+  hr { border: 0; border-top: 1px solid #ddd; margin: 40px 0 10px 0; }
+  .note { font-size: 0.8rem; color: #777; text-align: right; margin: 0; }
+
+  /* Phone adjustments */
   @media (max-width: 600px) {
-    body { padding: 14px 12px 40px 12px; font-size: 15px; }
-    h1 { font-size: 1.45em; }
-    h2 { font-size: 1.12em; margin-top: 26px; }
+    body { padding: 16px 14px 40px 14px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.22rem; margin-top: 28px; }
+    h3 { font-size: 1.05rem; }
     .date {
       float: none;
       display: block;
-      margin: 0 0 2px 0;
+      margin: 0 0 3px 0;
       color: #555;
-      font-size: 0.85em;
+      font-size: 0.88rem;
     }
-    .contact span { display: block; margin: 2px 0; }
+    .contact span { display: block; margin: 3px 0; }
     ul { padding-left: 18px; }
   }
 </style>
@@ -68,12 +80,8 @@
 </p>
 
 <h2>About Me</h2>
-<p>
-I am a Chemistry graduate with experience in experimental and computational chemistry. Till now I have been focusing on computational research; right now I am looking to improve my profile in wet lab through synthesis projects.
-</p>
-<p>
-Proficient in Python, molecular simulations, and software like ORCA and Avogadro, I have been conducting research in collaboration with IIT Gandhinagar.
-</p>
+<p>I am a Chemistry graduate with experience in experimental and computational chemistry. Till now I have been focusing on computational research; right now I am looking to improve my profile in wet lab through synthesis projects.</p>
+<p>Proficient in Python, molecular simulations, and software like ORCA and Avogadro, I have been conducting research in collaboration with IIT Gandhinagar.</p>
 
 <h2>My LaTeX Works</h2>
 <ul>
@@ -88,20 +96,23 @@ Proficient in Python, molecular simulations, and software like ORCA and Avogadro
 
 <div class="entry">
   <span class="date">Oct 2025</span>
-  <h3>Green Catalysis Lab</h3>
+  <h3>Project Assistant</h3>
+ <h3>Indian Institute of Science</h3>
   <p>PI: Dr. Navneet Kumar Gupta</p>
 </div>
 
 <div class="entry">
   <span class="date">June 2025</span>
-  <h3>Research Intern, Indian Institute of Technology Dharwad</h3>
+  <h3>Research Intern</h3>
+  <h3> Indian Institute of Technology Dharwad</h3>
   <p>Multi-scale Modeling &amp; Simulation of Functional Materials Group<br>
   PI: Dr. Sushanta K. Sethi</p>
 </div>
 
 <div class="entry">
   <span class="date">May 2024</span>
-  <h3>Research Intern, Indian Institute of Technology Gandhinagar</h3>
+  <h3>Research Intern<\h3>
+   <h3>Indian Institute of Technology Gandhinagar</h3>
   <p>Computational Molecular Engineering Group<br>
   PI: Dr. Raghavan Ranganathan</p>
 </div>
